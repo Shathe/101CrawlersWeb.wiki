@@ -1,6 +1,9 @@
+MÍNIMOS
+
 1. Un DSL con su correspondiente librería (guía de uso y ejemplos) que permita especificar un trabajo de crawler que se transforma en una especificación de Docker (Dockerfile) que crea un Sistema de crawling a medida.
 
-1. Una aplicación (Un shell propio) que puede gestionar desde línea de comandos dicho DSL creando, ejecutando y parando un contenedor. Esta aplicación debe ser capaz de: * Crear el docker-crawler personalizado
+1. Una aplicación (Un shell propio) que puede gestionar desde línea de comandos dicho DSL creando, ejecutando y parando un contenedor. Esta aplicación debe ser capaz de:
+* Crear el docker-crawler personalizado
 * Poder ponerlo en marcha
 * Poder extraer su contenido
 * Poder pararlo cuando se desee
