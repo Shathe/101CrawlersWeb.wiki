@@ -1,4 +1,5 @@
 Para crear el sistema de crawling se ha de especificar ciertos aspectos del sistema.
+[Ejemplo] (https://github.com/Shathe/101CrawlersWeb/blob/master/source-java/Crawler/conf.yml)
 
 En lo que se refiere al contenedor docker, se ha de espeficiar el sistema operativo sobre el que va a correr el sistema de crawling.
 Del OS se debe espeficiar el nombre y la versión de esta forma:
@@ -9,7 +10,19 @@ dockerOS:
   version: 14.04
    ```
 
-Respecto a 
+Respecto al sistema de crawling, se deben especificar aspectos sobre qué ssistema es y sobre su configuración que se aplicará en el momento en el que este se empiece a ejecutar.
+
+1. Se debe especificar el nombre y la versión del sistema de crawling.
+1. Las semillas que servirán como base al sistema
+1. El numero de rondas/iteraciones que el sistema permanecerá ejecutandose (A menos que se le fuerce a parar)
+1. Los plugins extras que se utilizarán
+1. El numero de bytes máximos para un documento parseado
+1. El número de links máximos que se puedan extraer de una sola url
+1. Si se admiten urls del dominio propio
+1. Tiempo máximo admitido para el fetch de una url
+1. El modo de colas que se utiliará (Default value is 'byHost', also takes 'byDomain' or 'byIP' )
+1. Configuraciones sobre el control de timeouts
+   ```
 #Crawling System
 crawlSystem:
     name: nutch
@@ -45,6 +58,8 @@ crawlSystem:
       fetchTimes: 100 # http.timeout
       #The default network timeout, in millisecond
       network: 10000 # http.timeout
+   ```
 
+Por el momento no hay ningún campo obligatorio, en el caso de tener un campo vació, no existente, o, no válido, se avisará con un "warning" pero se aplicarán valores por defecto.
 
-En el caso de que haya algún problema, los valores por defecto que se darán son:
+En el caso de que haya algún problema, los valores por defecto que se darán son los que aparecen escritos en esta guía a excepción de los plugins (que no se utilizará ninguno), y en las semillas, cuyo valor será 'https://www.google.es/'
