@@ -77,4 +77,4 @@ crawlSystem:
 
 Por el momento no hay ningún campo obligatorio, en el caso de tener un campo vació, no existente, o, no válido, se avisará con un "warning" pero se aplicarán valores por defecto.
 
-En el caso de que haya algún problema, los valores por defecto que se darán son los que aparecen escritos en esta guía a excepción de los plugins (que no se utilizará ninguno), y en las semillas, cuyo valor será 'https://www.google.es/'
+En el caso de que haya algún problema, los valores por defecto que se darán son los que aparecen escritos en esta guía a excepción de los plugins (que no se utilizará ninguno), y en las semillas, cuyo valor será la url del buscador de google (sería grave que se te olvidase especificar las seeds eh!)
