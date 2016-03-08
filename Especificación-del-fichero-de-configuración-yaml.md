@@ -1,9 +1,15 @@
 Para crear el sistema de crawling se ha de especificar ciertos aspectos del sistema.
-`#Docker container Operating System
+
+En lo que se refiere al contenedor docker, se ha de espeficiar el sistema operativo sobre el que va a correr el sistema de crawling.
+Del OS se debe espeficiar el nombre y la versión de esta forma:
+   ```
+#Docker container Operating System
 dockerOS:
   name: ubuntu
   version: 14.04
+   ```
 
+Respecto a 
 #Crawling System
 crawlSystem:
     name: nutch
@@ -39,7 +45,6 @@ crawlSystem:
       fetchTimes: 100 # http.timeout
       #The default network timeout, in millisecond
       network: 10000 # http.timeout
-`
 
 
 En el caso de que haya algún problema, los valores por defecto que se darán son:
