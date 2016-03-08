@@ -8,6 +8,9 @@ La parte de web actualmente está bajo desarrollo que se implementará cuando se
 
 La parte de Docker tiene dos carpetas, una para el [desarrollo](https://github.com/Shathe/101CrawlersWeb/tree/master/Docker/nutch_release) y donde se tiene la [última versión estable] (https://github.com/Shathe/101CrawlersWeb/tree/master/Docker/nutch_release).
 
-![Diagrama](https://raw.githubusercontent.com/Shathe/101CrawlersWeb/master/Diagrama101Crawlers.png?token=AKrKgt9MDzAeyg4nywb7c2OO3jWesfOdks5W3YcWwA%3D%3D)
+![Diagrama componentes](https://raw.githubusercontent.com/Shathe/101CrawlersWeb/master/(primer%20arcercamiento)%20DSL_Component_Diagram.jpg?token=AKrKgjCKV6yzTPDiHa76ej8_02qIE2CQks5W6Fb9wA%3D%3D)
 
+
+
+![Diagrama arquitectura](https://github.com/Shathe/101CrawlersWeb/blob/master/(primer%20arcercamiento)%20System_Arquitecture.jpg)
 Su funcionamiento está definido [aquí](https://github.com/Shathe/101CrawlersWeb/blob/master/Docker/nutch_release/Readme.txt) 
