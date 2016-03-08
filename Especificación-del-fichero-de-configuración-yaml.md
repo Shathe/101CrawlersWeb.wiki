@@ -1,6 +1,5 @@
 Para crear el sistema de crawling se ha de especificar ciertos aspectos del sistema.
-`
-#Docker container Operating System
+`#Docker container Operating System
 dockerOS:
   name: ubuntu
   version: 14.04
@@ -40,7 +39,6 @@ crawlSystem:
       fetchTimes: 100 # http.timeout
       #The default network timeout, in millisecond
       network: 10000 # http.timeout
-
 `
 
 
