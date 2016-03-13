@@ -38,7 +38,9 @@ crawlSystem:
     #number of rounds the crawler is going to iterate
     rounds: 2
 
-    #seeds are separated by line break and preceded by '- '
+    #plugins are separated by line break and preceded by '- '
+    #The plugin.jar and plugin.xml must be in the same directory
+    #each one have to be named as the plugin they belong to.
     plugins:
       - nombrePlugin1
       - nombrePlugin2
@@ -75,6 +77,8 @@ crawlSystem:
 
    ```
 
-Por el momento no hay ningún campo obligatorio, en el caso de tener un campo vació, no existente, o, no válido, se avisará con un "warning" pero se aplicarán valores por defecto.
 
-En el caso de que haya algún problema, los valores por defecto que se darán son los que aparecen escritos en esta guía a excepción de los plugins (que no se utilizará ninguno), y en las semillas, cuyo valor será la url del buscador de google (sería grave que se te olvidase especificar las seeds eh!)
+
+En el caso de que haya algún problema, se indicará el primer error encontrado.
+
+Si se quiere añadir un plugin, se debe tener en el mismo directorio el plugin.xml y el plugin.jar, llamados del mismo modo que el plugin
