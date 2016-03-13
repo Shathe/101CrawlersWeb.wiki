@@ -38,12 +38,13 @@ crawlSystem:
     #number of rounds the crawler is going to iterate
     rounds: 2
 
-    #plugins are separated by line break and preceded by '- '
-    #The plugin.jar and plugin.xml must be in the same directory
-    #each one have to be named as the plugin they belong to.
+       #plugins are separated by line break and preceded by '- '
+    #First goes the plugin named followed by the jar files.
+    #The plugin.xml must be in the same directory and it has to be named as
+    #the plugin
     plugins:
-      - nombrePlugin1
-      - nombrePlugin2
+      - nombrePlugin1 file.jar file2.jar
+      - nombrePlugin2 file.jar
 
     #the structure of the crawled info, you can choose between text or hmtl
     infoCrawled: text
