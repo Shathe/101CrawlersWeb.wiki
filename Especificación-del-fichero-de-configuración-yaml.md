@@ -60,9 +60,6 @@ crawlSystem:
     #Maximum number of Inlinks per URL to be kept in LinkDb.
     linksLimitURL: 10000 # db.max.inlinks
 
-    # If true, when adding new links to a page, links from the same host are ignored.
-    internalLinks: true # db.ignore.internal.links
-
     # Determines how to put URLs into queues. Default value is 'byHost', also takes 'byDomain' or 'byIP'.
     queueMode: byHost # fetcher.queue.mode
 
