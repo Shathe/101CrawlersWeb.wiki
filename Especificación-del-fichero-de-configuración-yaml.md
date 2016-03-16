@@ -54,7 +54,7 @@ crawlSystem:
     queueMode: byHost # fetcher.queue.mode
 
 #OPTIONAL CONFIGURATIONS (CAN BE OMITTED)
-    #The length limit for downloaded content
+    #The length limit for downloaded content  (-1 for o limit)
     maxFileLength: 65536 # file.content.limit  and http.content.limit
     # If the Crawl-Delay in robots.txt is set to greater than this value (in seconds)
     # then the fetcher will skip this page, generating an error report. If set to -1
