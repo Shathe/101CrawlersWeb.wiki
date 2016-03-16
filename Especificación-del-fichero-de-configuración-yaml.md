@@ -25,6 +25,7 @@ Respecto al sistema de crawling, se deben especificar aspectos sobre qué sistem
 
 
    ```
+#COMPULSORY CONFIGURATIONS (MUST BE SPECIFIED)
 #Docker container Operating System
 dockerOS:
   name: ubuntu
@@ -49,6 +50,10 @@ crawlSystem:
       - protocol-file2 src/test/resources/es/unizar/iaaa/crawler/butler/builders/protocol-file2.xml src/test/resources/es/unizar/iaaa/crawler/butler/builders/protocol-file2.jar
     #the structure of the crawled info, you can choose between text or hmtl
     infoCrawled: text
+  # Determines how to put URLs into queues. Default value is 'byHost', also takes 'byDomain' or 'byIP'.
+    queueMode: byHost # fetcher.queue.mode
+
+#OPTIONAL CONFIGURATIONS (CAN BE OMITTED)
     #The length limit for downloaded content
     maxFileLength: 65536 # file.content.limit  and http.content.limit
     # If the Crawl-Delay in robots.txt is set to greater than this value (in seconds)
@@ -57,8 +62,6 @@ crawlSystem:
     maxCrawlDelay: 50 # fetcher.max.crawl.delay
     #Maximum number of Inlinks per URL to be kept in LinkDb.
     linksLimitURL: 10000 # db.max.inlinks
-    # Determines how to put URLs into queues. Default value is 'byHost', also takes 'byDomain' or 'byIP'.
-    queueMode: byHost # fetcher.queue.mode
     timeouts:
       #	Timeout in seconds for the parsing of a document
       parser: 30 # parser.timeout
