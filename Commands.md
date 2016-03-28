@@ -13,14 +13,6 @@ $> config --file conf.yml --idUser 1 --idCrawl 1
 $> config --help
 ```
 
-CONFIG:
-- El comando config, crea todos los ficheros the configuración necesarios si el fichero está correctamente formado
-- Config command, the one which crates every configuration file as long as the configuration file is well formed
-```sh
-$> config --file conf.yml --idUser 1 --idCrawl 1
-$> config --help
-```
-
 BUILD:
 - El comando build, crea la imagen de docker siempre que existan los ficheros necesarios
 - Build command, the one which creates the docker image as long as the files exist
@@ -69,3 +61,15 @@ STOPCONTAINER:
 $> stopContainer --idUser 1 --idCrawl 1
 $> stopContainer --help
 ```
+
+Commands not implemented yet:
+
+-index --idUser --idCrawler
+-search --words -idUSer -idCrawler
+
+Estos comandos tendrán sentido una vez se implante Lucene y el sistema de indexacion en el DSL
+
+-images --idUser //Shows all of the images created by a specific user 
+-containers --idUser //Shows all of the containers created by t a specific user
+
+El sentido de estos dos comandos, lo veo en el spring shell remote, no en el que hay ahora, dado que un usuario podría tener en varias maquinas diferentes, y esto solo podria consultarlo el servidor central
