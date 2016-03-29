@@ -62,6 +62,15 @@ $> stopContainer --idUser 1 --idCrawl 1
 $> stopContainer --help
 ```
 
+PAUSECONTAINER:
+- El comando pauseContainer, pausa el contenedor siempre que este exista
+- pauseContainer command, the one which pauses the container as long as the container exists
+```sh
+$> pauseContainer --idUser 1 --idCrawl 1
+$> pauseContainer --help
+```
+
+
 DELETEIMAGEN:
 - El comando deleteImage, elimina la imagen de docker
 - deleteImage command, the one which deletes the docker image
