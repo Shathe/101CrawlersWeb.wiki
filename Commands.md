@@ -62,6 +62,22 @@ $> stopContainer --idUser 1 --idCrawl 1
 $> stopContainer --help
 ```
 
+DELETEIMAGEN:
+- El comando deleteImage, elimina la imagen de docker
+- deleteImage command, the one which deletes the docker image
+```sh
+$> deleteImage --idUser 1 --idCrawl 1
+$> deleteImage --help
+```
+
+DELETECONTAINER:
+- El comando deleteContainer, elimina el contenedor de docker
+- deleteContainer command, the one which deletes the docker contenedor
+```sh
+$> deleteContainer --idUser 1 --idCrawl 1
+$> deleteContainer --help
+```
+
 Commands not implemented yet:
 
 -index --idUser --idCrawler
