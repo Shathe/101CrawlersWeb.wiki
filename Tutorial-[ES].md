@@ -2,7 +2,7 @@ Lo primero de todo es crear el fichero de configuración acorde con [esta especi
 
 Por ejemplo este fichero:
 
-`
+```
 dockerOS:
   name: ubuntu
   version: 14.04
@@ -19,7 +19,7 @@ crawlSystem:
 
     #No necesito ninguna configuración opcional
 
-`
+```
 
 Una vez se tiene el fichero, ejecuto la consola y sigo estos pasos:
 
