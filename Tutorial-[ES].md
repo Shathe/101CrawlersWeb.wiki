@@ -75,7 +75,22 @@ Crawler started
 Ahora mismo el crawler está en marcha y se ejecutará las rondas que haya sido configurado o hasta que ya no tenga enlaces. 
 Ahora ya solo hay que esperar a recopilar la información.
 
-5. Extraer la información:
+5. Ahora tengo que esperar (o no) a que termine el crawler de ejecutarse, ¿Cómo lo puedo saber? si ejecuto:
+```
+finished --idUser 1 --idCrawl 1 
+```
+Las dos posibles salidas son:
+```
+The crawler hasn't finised yet
+```
+Si no ha acabado, como nada más ejecutarlo.
+O por el contrario, si en mi caso, he esperado unos diez minutos
+```
+Yes, the crawler has finish
+```
+
+
+6. Extraer la información:
 
 Este comando será modificado en posteriores versiones facilitando la búsqueda y la extracción. Hoy por hoy, tan solo recoge en un fichero toda la información recopilada, por ejemplo voy a extraer toda la información a mi carpeta personal de documentos.
 ```
