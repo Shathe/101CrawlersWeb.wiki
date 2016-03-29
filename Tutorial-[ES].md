@@ -37,7 +37,7 @@ configurated successfully
 
 En este paso el sistema validará el fichero de configuración. En el caso de que exista algún error indicará donde y cual. En caso de que todo sea correcto, creará los ficheros necesarios.
 
-1. Ejecutar su construcción:
+2. Ejecutar su construcción:
 ```
 build --idUser 1 --idCrawl 1
 ```
@@ -49,7 +49,7 @@ Salida esperada:
 
 En este paso, el sistema creará la imagen de docker especificada por el usuario con el sistema de crawling y sus configuraciones que se hayan especificado.
 
-1. Ejecutar el arranque de docker:
+3. Ejecutar el arranque de docker:
 ```
 start --idUser 1 --idCrawl 1
 ```
@@ -62,7 +62,7 @@ Container started
 Ahora mismo el contenedor de docker está en marcha. Solo está en marcha el sistema operativo en el contenedor, el siguiente paso es poner el crawler en marcha.
 En caso de que el contenedor haya sido pausado o parado, este comando servirá también para reanudarlo
 
-1. Ejecutar el arranque del crawler:
+4. Ejecutar el arranque del crawler:
 ```
 run --idUser 1 --idCrawl 1
 ```
@@ -75,7 +75,7 @@ Crawler started
 Ahora mismo el crawler está en marcha y se ejecutará las rondas que haya sido configurado o hasta que ya no tenga enlaces. 
 Ahora ya solo hay que esperar a recopilar la información.
 
-1. Extraer la información:
+5. Extraer la información:
 
 Este comando será modificado en posteriores versiones facilitando la búsqueda y la extracción. Hoy por hoy, tan solo recoge en un fichero toda la información recopilada, por ejemplo voy a extraer toda la información a mi carpeta personal de documentos.
 ```
@@ -90,7 +90,7 @@ Extracted correctly
 Compruebo que esté generado el fichero y así es, en /home/shathe/Documents/salida.txt está el fichero creado.
 
 
-Comandos útiles pero no imprescindibles:
+Comandos útiles pero prescindibles:
 
 * Si en algún momento quiero parar la ejecución del crawler tan solo tengo que ejecutar:
 ```
@@ -126,7 +126,7 @@ Container paused correctly
 
 * Si quiero borrar el contenedor tan solo tengo que ejecutar:
 ```
-deleteContainer
+deleteContainer --idUser 1 --idCrawl 1
 ```
 
 Salida esperada:
@@ -136,13 +136,15 @@ Container deleted correctly
 
 * Y si en cambio lo que quiero borrar es la imagen tan solo tengo que ejecutar:
 ```
-deleteImage
+deleteImage --idUser 1 --idCrawl 1
 ```
 
 Salida esperada:
 ```
 Image deleted correctly
 ```
+
+Los comandos de borrar suelen ser útiles cuando el crawler ha terminado 
 
 
 Si existe algún error al ejecutar los comandos, se avisará por pantalla de qué error es.
