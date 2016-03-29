@@ -1,6 +1,3 @@
-* 36
-* 35 
-* 37
 * 31 tutorial 
 * 26 27 Lucene
 * 25 Parte 1: comandos Indexacion
