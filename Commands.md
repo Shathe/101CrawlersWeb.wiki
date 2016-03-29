@@ -41,7 +41,7 @@ EXTRACT:
 - El comando extract, extrae la información recopilada siempre que el contendor exista
 - Extract command, the one which extract the information crawled as long as the container exists
 ```sh
-$> extract --idUser 1 --idCrawl 1 --path /home/shathe
+$> extract --idUser 1 --idCrawl 1 --path /home/shathe/salida.txt
 $> extract --help
 ```
 
