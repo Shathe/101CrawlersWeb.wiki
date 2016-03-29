@@ -1,0 +1,148 @@
+Lo primero de todo es crear el fichero de configuración acorde con [esta especificación](https://github.com/Shathe/101CrawlersWeb/wiki/Especificaci%C3%B3n-del-fichero-de-configuraci%C3%B3n-yaml)
+
+Por ejemplo este fichero:
+
+`
+dockerOS:
+  name: ubuntu
+  version: 14.04
+
+crawlSystem:
+    name: nutch
+    version: 1.9
+    seeds:
+      - https://eina.unizar.es/
+      - http://www.unizar.es/
+    rounds: 2
+    infoCrawled: text
+    queueMode: byHost
+
+    #No necesito ninguna configuración opcional
+
+`
+
+Una vez se tiene el fichero, ejecuto la consola y sigo estos pasos:
+
+Supongamos que somos el usuario con identificador 1 y que es nuestro primer crawler.
+
+1. Ejecutar la configuración: 
+```
+config --file unizar-conf.yml --idUser 1 --idCrawl 1
+```
+
+Salida esperada:
+```
+configurated successfully
+```
+
+En este paso el sistema validará el fichero de configuración. En el caso de que exista algún error indicará donde y cual. En caso de que todo sea correcto, creará los ficheros necesarios.
+
+1. Ejecutar su construcción:
+```
+build --idUser 1 --idCrawl 1
+```
+
+Salida esperada:
+```
+Image built successfully
+```
+
+En este paso, el sistema creará la imagen de docker especificada por el usuario con el sistema de crawling y sus configuraciones que se hayan especificado.
+
+1. Ejecutar el arranque de docker:
+```
+start --idUser 1 --idCrawl 1
+```
+
+Salida esperada:
+```
+Container started
+```
+
+Ahora mismo el contenedor de docker está en marcha. Solo está en marcha el sistema operativo en el contenedor, el siguiente paso es poner el crawler en marcha.
+En caso de que el contenedor haya sido pausado o parado, este comando servirá también para reanudarlo
+
+1. Ejecutar el arranque del crawler:
+```
+run --idUser 1 --idCrawl 1
+```
+
+Salida esperada:
+```
+Crawler started
+```
+
+Ahora mismo el crawler está en marcha y se ejecutará las rondas que haya sido configurado o hasta que ya no tenga enlaces. 
+Ahora ya solo hay que esperar a recopilar la información.
+
+1. Extraer la información:
+
+Este comando será modificado en posteriores versiones facilitando la búsqueda y la extracción. Hoy por hoy, tan solo recoge en un fichero toda la información recopilada, por ejemplo voy a extraer toda la información a mi carpeta personal de documentos.
+```
+extract --idUser 1 --idCrawl 1 --path /home/shathe/Documents/salida.txt
+```
+
+Salida esperada:
+```
+Extracted correctly
+```
+
+Compruebo que esté generado el fichero y así es, en /home/shathe/Documents/salida.txt está el fichero creado.
+
+
+Comandos útiles pero no imprescindibles:
+
+* Si en algún momento quiero parar la ejecución del crawler tan solo tengo que ejecutar:
+```
+stopCrawl --idUser 1 --idCrawl 1
+```
+
+Salida esperada:
+```
+Crawl stopped correctly
+```
+
+
+* Si quiero parar el contenedor porque por ejemplo, quiero pararlo para eliminarlo, tan solo tengo que ejecutar:
+```
+stopContainer --idUser 1 --idCrawl 1
+```
+
+Salida esperada:
+```
+Container stopped correctly
+```
+
+
+* Si quiero pausar el contenedor porque por ejemplo, no quiero que avance de momento o no quiero gastar recursos, ejecuto:
+```
+pauseContainer --idUser 1 --idCrawl 1
+```
+
+Salida esperada:
+```
+Container paused correctly
+```
+
+* Si quiero borrar el contenedor tan solo tengo que ejecutar:
+```
+deleteContainer
+```
+
+Salida esperada:
+```
+Container deleted correctly
+```
+
+* Y si en cambio lo que quiero borrar es la imagen tan solo tengo que ejecutar:
+```
+deleteImage
+```
+
+Salida esperada:
+```
+Image deleted correctly
+```
+
+
+Si existe algún error al ejecutar los comandos, se avisará por pantalla de qué error es.
