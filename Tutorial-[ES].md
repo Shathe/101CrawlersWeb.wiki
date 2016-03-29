@@ -86,7 +86,7 @@ The crawler hasn't finised yet
 Si no ha acabado, como nada más ejecutarlo.
 O por el contrario, si en mi caso, he esperado unos diez minutos
 ```
-Yes, the crawler has finish
+Yes, the crawler has finished
 ```
 
 
