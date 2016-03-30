@@ -49,7 +49,7 @@ Salida esperada:
 
 En este paso, el sistema creará la imagen de docker especificada por el usuario con el sistema de crawling y sus configuraciones que se hayan especificado.
 
-3. Ejecutar el arranque de docker:
+-3. Ejecutar el arranque de docker:
 ```
 start --idUser 1 --idCrawl 1
 ```
@@ -62,7 +62,7 @@ Container started
 Ahora mismo el contenedor de docker está en marcha. Solo está en marcha el sistema operativo en el contenedor, el siguiente paso es poner el crawler en marcha.
 En caso de que el contenedor haya sido pausado o parado, este comando servirá también para reanudarlo
 
-4. Ejecutar el arranque del crawler:
+-4. Ejecutar el arranque del crawler:
 ```
 run --idUser 1 --idCrawl 1
 ```
@@ -75,7 +75,7 @@ Crawler started
 Ahora mismo el crawler está en marcha y se ejecutará las rondas que haya sido configurado o hasta que ya no tenga enlaces. 
 Ahora ya solo hay que esperar a recopilar la información.
 
-5. Ahora tengo que esperar (o no) a que termine el crawler de ejecutarse, ¿Cómo lo puedo saber? si ejecuto:
+-5. Ahora tengo que esperar (o no) a que termine el crawler de ejecutarse, ¿Cómo lo puedo saber? si ejecuto:
 ```
 finished --idUser 1 --idCrawl 1 
 ```
@@ -90,7 +90,7 @@ Yes, the crawler has finished
 ```
 
 
-6. Extraer la información:
+-6. Extraer la información:
 
 Este comando será modificado en posteriores versiones facilitando la búsqueda y la extracción. Hoy por hoy, tan solo recoge en un fichero toda la información recopilada, por ejemplo voy a extraer toda la información a mi carpeta personal de documentos.
 ```
