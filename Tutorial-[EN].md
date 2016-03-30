@@ -3,8 +3,7 @@ First of all, is creating the configuration file acording to [this specification
 
 For example:
 
-
-`
+```
 dockerOS:
   name: ubuntu
   version: 14.04
@@ -21,5 +20,154 @@ crawlSystem:
 
     #I don't need any optional configuration
 
-`
+```
 
+This file is here [conf_tutorial.yml] (https://github.com/Shathe/101CrawlersWeb/blob/master/conf_tutorial.yml), in order to being able to use it, it must be at the same folder level than butler, like in this proyect.
+
+Let's execute the Application and the console will open to us.
+For this tutorial We are going to play the role of the User 1 and we are going to create our first crawl.
+
+-1. Execute the configuration: 
+```
+config --file unizar-conf.yml --idUser 1 --idCrawl 1
+```
+
+Expected output:
+```
+configurated successfully
+```
+
+In this step, the system will validate our file. If there is any error on the file, we will be warned about what error is and where the error is. If everything is OK, the system will create the required files for the crawl.
+
+
+-2. Execute its building:
+```
+build --idUser 1 --idCrawl 1
+```
+
+Expected output:
+```
+Image built successfully
+```
+
+In this step, the system will create the docker image (specified by the user in the configuration file) as well as the crawling system.
+
+
+-3. Start docker:
+```
+start --idUser 1 --idCrawl 1
+```
+
+Expected output:
+```
+Container started
+```
+
+In this moment, the system has created the docker container which is running. But actually, the crawl is not, ony the Operating system so the next step is running the crawl.
+
+This command works for restarting the container when it has been whether paused or stopped.
+
+
+-4. Run the crawl:
+```
+run --idUser 1 --idCrawl 1
+```
+
+Expected output:
+```
+Crawler started
+```
+
+Now the crawl is running and it will keep doing it the number of rounds specified in the file, in our case this is 2.
+Now the only thing to do left is getting the crawled information.
+
+We can extract this information whether the crawl has finished or not, Knowing this is a good thing, though.
+
+-5. How can we know if the crawl has finished?:
+```
+finished --idUser 1 --idCrawl 1 
+```
+Possible outputs:
+```
+The crawler hasn't finised yet
+```
+Or
+```
+Yes, the crawler has finished
+```
+
+
+-6. Extracting the information:
+
+This command will be improved making the search and extraction easier. 
+For the time being, this command extract all the crawled information in a file. For instance, we are going to get it in an output.txt file in my documents folder
+```
+extract --idUser 1 --idCrawl 1 --path /home/shathe/Documents/output.txt
+```
+
+Expected output:
+```
+Extracted correctly
+```
+
+And yes, if I check it, the file has been created
+
+Useful commands:
+
+* If we ever need to stop the crawl:
+```
+stopCrawl --idUser 1 --idCrawl 1
+```
+
+Expected output:
+```
+Crawl stopped correctly
+```
+
+This is useful if we want to stop consuming resources when we have extracted some information and we do not need more.
+
+
+* If we ever need to stop the container:
+```
+stopContainer --idUser 1 --idCrawl 1
+```
+
+Expected output:
+```
+Container stopped correctly
+```
+Useful for not cosuming resources anymore.
+
+* If we want to pause the container because I dont want the crawl to keep going:
+```
+pauseContainer --idUser 1 --idCrawl 1
+```
+
+Expected output:
+```
+Container paused correctly
+```
+
+* If we want to delete the container:
+```
+deleteContainer --idUser 1 --idCrawl 1
+```
+
+Salida esperada:
+Expected output:
+Container deleted correctly
+```
+
+* If we want to delete the docker image:
+```
+deleteImage --idUser 1 --idCrawl 1
+```
+
+Expected output:
+```
+Image deleted correctly
+```
+
+This kind of commands are normally use when the crawl has finished and we have extracted the information
+
+If there's any error when we execute these commands, the system will warn us.
