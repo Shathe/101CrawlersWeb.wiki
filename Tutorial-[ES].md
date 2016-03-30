@@ -21,9 +21,9 @@ crawlSystem:
 
 ```
 
-Este fichero está en el proyecto [conf_tutorial.yml] (https://github.com/Shathe/101CrawlersWeb/blob/master/conf_tutorial.yml), para ejecutar, tiene que estar al mismo nivel (de carpetas) que butler, como está en el proyecto
-Una vez se tiene el fichero, se debe poner en la ruta donde van los ficheros de este tipo, por el momento es es/unizar/iaaa/crawler/butler/builders/ y ejecuto la consola y sigo estos pasos:
+Este fichero está en el proyecto [conf_tutorial.yml] (https://github.com/Shathe/101CrawlersWeb/blob/master/conf_tutorial.yml), para utlizarlo, tiene que estar al mismo nivel (de carpetas) que butler, como está en el proyecto.
 
+Ejecutamos la aplicación y se nos abrirá la consola.
 Supongamos que somos el usuario con identificador 1 y que es nuestro primer crawler.
 
 -1. Ejecutar la configuración: 
