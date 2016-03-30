@@ -21,7 +21,7 @@ crawlSystem:
 
 ```
 
-Este fichero está en el proyecto conf_tutorial.yml
+Este fichero está en el proyecto [conf_tutorial.yml] (https://github.com/Shathe/101CrawlersWeb/blob/master/conf_tutorial.yml), para ejecutar, tiene que estar al mismo nivel (de carpetas) que butler, como está en el proyecto
 Una vez se tiene el fichero, se debe poner en la ruta donde van los ficheros de este tipo, por el momento es es/unizar/iaaa/crawler/butler/builders/ y ejecuto la consola y sigo estos pasos:
 
 Supongamos que somos el usuario con identificador 1 y que es nuestro primer crawler.
@@ -118,6 +118,7 @@ Salida esperada:
 Crawl stopped correctly
 ```
 
+Esto sirve para poder eliminarlo, cuando el crawler haya terminado y ya no se necesite gastar recursos.
 
 * Si quiero parar el contenedor porque por ejemplo, quiero pararlo para eliminarlo, tan solo tengo que ejecutar:
 ```
@@ -160,7 +161,7 @@ Salida esperada:
 Image deleted correctly
 ```
 
-Los comandos de borrar suelen ser útiles cuando el crawler ha terminado 
+Los comandos de borrar suelen ser útiles cuando el crawler ha terminado.
 
 
 Si existe algún error al ejecutar los comandos, se avisará por pantalla de qué error es.
