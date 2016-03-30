@@ -118,7 +118,6 @@ Salida esperada:
 Crawl stopped correctly
 ```
 
-Esto sirve para poder eliminarlo, cuando el crawler haya terminado y ya no se necesite gastar recursos.
 
 * Si quiero parar el contenedor porque por ejemplo, quiero pararlo para eliminarlo, tan solo tengo que ejecutar:
 ```
@@ -129,6 +128,7 @@ Salida esperada:
 ```
 Container stopped correctly
 ```
+Esto sirve para poder eliminarlo, cuando el crawler haya terminado y ya no se necesite gastar recursos.
 
 
 * Si quiero pausar el contenedor porque por ejemplo, no quiero que avance de momento o no quiero gastar recursos, ejecuto:
