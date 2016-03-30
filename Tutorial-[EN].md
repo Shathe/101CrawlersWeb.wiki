@@ -152,9 +152,8 @@ Container paused correctly
 ```
 deleteContainer --idUser 1 --idCrawl 1
 ```
-
-Salida esperada:
 Expected output:
+```
 Container deleted correctly
 ```
 
