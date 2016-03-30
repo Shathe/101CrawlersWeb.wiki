@@ -37,6 +37,13 @@ $> run --idUser 1 --idCrawl 1
 $> run --help
 ```
 
+FINISHED:
+- El comando finished, te dice si el crawler ha terminado
+- Extract command, the one which says whether the crawler has finished or not
+```sh
+$> finished --idUser 1 --idCrawl 1 --path /home/shathe/salida.txt
+$> finished --help
+```
 EXTRACT:
 - El comando extract, extrae la información recopilada siempre que el contendor exista
 - Extract command, the one which extract the information crawled as long as the container exists
