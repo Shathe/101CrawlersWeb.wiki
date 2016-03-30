@@ -21,6 +21,7 @@ crawlSystem:
 
 ```
 
+Este fichero está en el proyecto conf_tutorial.yml
 Una vez se tiene el fichero, se debe poner en la ruta donde van los ficheros de este tipo, por el momento es es/unizar/iaaa/crawler/butler/builders/ y ejecuto la consola y sigo estos pasos:
 
 Supongamos que somos el usuario con identificador 1 y que es nuestro primer crawler.
