@@ -37,7 +37,7 @@ configurated successfully
 
 En este paso el sistema validará el fichero de configuración. En el caso de que exista algún error indicará donde y cual. En caso de que todo sea correcto, creará los ficheros necesarios.
 
-2. Ejecutar su construcción:
+ 2. Ejecutar su construcción:
 ```
 build --idUser 1 --idCrawl 1
 ```
