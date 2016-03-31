@@ -28,7 +28,7 @@ Supongamos que somos el usuario con identificador 1 y que es nuestro primer craw
 
 -1. Ejecutar la configuración: 
 ```
-config --file unizar-conf.yml --idUser 1 --idCrawl 1
+config --file conf_tutorial.yml --idUser 1 --idCrawl 1
 ```
 
 Salida esperada:
