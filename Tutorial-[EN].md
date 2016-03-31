@@ -29,7 +29,7 @@ For this tutorial We are going to play the role of the User 1 and we are going t
 
 -1. Execute the configuration: 
 ```
-config --file unizar-conf.yml --idUser 1 --idCrawl 1
+config --file conf_tutorial.yml --idUser 1 --idCrawl 1
 ```
 
 Expected output:
