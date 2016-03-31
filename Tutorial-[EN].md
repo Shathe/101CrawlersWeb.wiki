@@ -24,7 +24,7 @@ crawlSystem:
 
 This file is here [conf_tutorial.yml] (https://github.com/Shathe/101CrawlersWeb/blob/master/conf_tutorial.yml), in order to being able to use it, it must be at the same folder level than butler, like in this proyect.
 
-Let's execute the Application executing this [script] (https://github.com/Shathe/101CrawlersWeb/blob/master/Shell.sh):
+Let's execute the Application executing this [script] (https://github.com/Shathe/101CrawlersWeb/blob/master/Shell.sh) in order to open the shell:
 
 For this tutorial We are going to play the role of the User 1 and we are going to create our first crawl.
 
