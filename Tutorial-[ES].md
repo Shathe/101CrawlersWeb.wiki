@@ -179,3 +179,8 @@ Los comandos de borrar suelen ser útiles cuando el crawler ha terminado.
 
 
 Si existe algún error al ejecutar los comandos, se avisará por pantalla de qué error es.
+
+Para salir tanto solo ejecuta :
+```
+bye
+```
