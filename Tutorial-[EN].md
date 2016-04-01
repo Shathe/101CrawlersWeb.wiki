@@ -85,6 +85,21 @@ Now the only thing to do left is getting the crawled information.
 We can extract this information whether the crawl has finished or not, Knowing this is a good thing, though.
 
 -5. How can we know if the crawl has finished?:
+
+We can execute the info command, let's see:
+```
+info --idUser 1 --idCrawl 1 
+```
+Expected output:
+```
+The crawler is running
+```
+
+We see the crawler in now running, let's wait some minutes
+[.. 10 minutes later..]
+
+Now we are going to execute another command to see if it has finished:
+
 ```
 finished --idUser 1 --idCrawl 1 
 ```
