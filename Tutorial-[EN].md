@@ -186,3 +186,8 @@ Image deleted correctly
 This kind of commands are normally use when the crawl has finished and we have extracted the information
 
 If there's any error when we execute these commands, the system will warn us.
+
+If you want to exit just execute:
+```
+bye
+```
