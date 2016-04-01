@@ -78,6 +78,19 @@ Ahora mismo el crawler está en marcha y se ejecutará las rondas que haya sido 
 Ahora ya solo hay que esperar a recopilar la información.
 
 -5. Ahora tengo que esperar (o no) a que termine el crawler de ejecutarse, ¿Cómo lo puedo saber? si ejecuto:
+
+
+Vamos a ejecutar un comando para saber información sobre el crawler
+```
+info --idUser 1 --idCrawl 1 
+```
+Salida esperada:
+```
+The crawler is running
+```
+
+Ahora vamos a esperar unos minutos a que termine
+[.. 10 minutes después..]
 ```
 finished --idUser 1 --idCrawl 1 
 ```
