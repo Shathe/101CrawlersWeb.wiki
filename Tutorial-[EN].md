@@ -116,18 +116,29 @@ Yes, the crawler has finished
 
 -6. Extracting the information:
 
-This command will be improved making the search and extraction easier. 
-For the time being, this command extract all the crawled information in a file. For instance, we are going to get it in an output.txt file in my documents folder
+First of all we have to know, before searching, we have to index the information. As we have set "extraction: round" it will be indexed in each round so the index will be updated. Nevertheless we can do it ourselves
+
 ```
-extract --idUser 1 --idCrawl 1 --path /home/shathe/Documents/output.txt
+index --idUser 1 --idCrawl 1 
 ```
 
 Expected output:
 ```
-Extracted correctly
+Indexed correctly
 ```
 
-And yes, if I check it, the file has been created
+And know we can search the information we want just like this:
+```
+search --query 'unizar universidad'  --idCrawl 1 --idUser 1
+```
+
+Expected output:
+```
+58 total matching documents
+best match http://paper.li/CatedrasUnizar/1361728396
+```
+The system will also create a file with the 58 total matching documents
+
 
 Useful commands:
 
