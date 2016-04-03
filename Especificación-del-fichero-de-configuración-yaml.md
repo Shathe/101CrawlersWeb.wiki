@@ -21,8 +21,8 @@ Respecto al sistema de crawling, se deben especificar aspectos sobre qué sistem
 1. Si se admiten urls del dominio propio
 1. Tiempo máximo admitido para el fetch de una url
 1. El modo de colas que se utilizará (Default value is 'byHost', also takes 'byDomain' or 'byIP' )
+1. El modo de extracción que se utilizará, posibles valores [round | finish ]
 1. Configuraciones sobre el control de timeouts
-
 
    ```
 #COMPULSORY CONFIGURATIONS (MUST BE SPECIFIED)
