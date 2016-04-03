@@ -106,21 +106,30 @@ Yes, the crawler has finished
 ```
 
 
--6. Extraer la información:
+-6.Extraer la información:
 
-Este comando será modificado en posteriores versiones facilitando la búsqueda y la extracción. Hoy por hoy, tan solo recoge en un fichero toda la información recopilada, por ejemplo voy a extraer toda la información a mi carpeta personal de documentos.
-```
-extract --idUser 1 --idCrawl 1 --path /home/shathe/Documents/salida.txt
-```
+Lo primero de todo, hay que tener en cuenta que antes de poder buscar, hay que indexar la información. Como hemos elegido "extraction: round" se irá actualizando el índice solo, pero de todas formas, podemos hacerlo manualmente.
 
-Salida esperada:
 ```
-Extracted correctly
+index --idUser 1 --idCrawl 1 
 ```
 
-Compruebo que esté generado el fichero y así es, en /home/shathe/Documents/salida.txt está el fichero creado.
+Expected output:
+```
+Indexed correctly
+```
 
+Y ahora para realizar una búsqueda tan solo tenemos que hacer esto:
+```
+search --query 'unizar universidad'  --idCrawl 1 --idUser 1
+```
 
+Expected output:
+```
+58 total matching documents
+best match http://paper.li/CatedrasUnizar/1361728396
+```
+The system will also create a file with the 58 total matching documents
 Comandos útiles pero prescindibles:
 
 * Si en algún momento quiero parar la ejecución del crawler tan solo tengo que ejecutar:
