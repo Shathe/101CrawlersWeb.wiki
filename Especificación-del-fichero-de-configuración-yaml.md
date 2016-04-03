@@ -41,6 +41,9 @@ crawlSystem:
       - https://dzone.com/articles/
     #number of rounds the crawler is going to iterate
     rounds: 2
+    # whether the extraction is going to be made at every round or only at the finished of the crawl
+    # Possibles values [round | finish ]
+    extraction: round
     #the structure of the crawled info, you can choose between text or hmtl
     infoCrawled: text
   # Determines how to put URLs into queues. Default value is 'byHost', also takes 'byDomain' or 'byIP'.
