@@ -143,7 +143,9 @@ http://www.unizar.es/
 Results shown
 ```
 
-We can even specify the number of results we want to see in the console
+We can even specify the number of results we want to see in the console.
+If we don't specify a maximun number of results, the system will return us all the results
+
 The system will also create a file with the 58 total matching documents
 
 
