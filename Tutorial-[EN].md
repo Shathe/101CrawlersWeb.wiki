@@ -129,14 +129,21 @@ Indexed correctly
 
 And know we can search the information we want just like this:
 ```
-search --query 'unizar universidad'  --idCrawl 1 --idUser 1
+search --query 'unizar universidad'  --idCrawl 1 --idUser 1 --max 5
 ```
 
 Expected output:
 ```
 58 total matching documents
-best match http://paper.li/CatedrasUnizar/1361728396
+http://paper.li/CatedrasUnizar/1361728396
+https://twitter.com/unizar
+https://twitter.com/EINAunizar
+http://paper.li/OTRI_Unizar/1374046234
+http://www.unizar.es/
+Results shown
 ```
+
+We can even specify the number of results we want to see in the console
 The system will also create a file with the 58 total matching documents
 
 
