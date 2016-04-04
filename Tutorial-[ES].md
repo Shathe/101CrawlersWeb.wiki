@@ -127,9 +127,17 @@ search --query 'unizar universidad'  --idCrawl 1 --idUser 1
 Expected output:
 ```
 58 total matching documents
-best match http://paper.li/CatedrasUnizar/1361728396
+http://paper.li/CatedrasUnizar/1361728396
+https://twitter.com/unizar
+https://twitter.com/EINAunizar
+http://paper.li/OTRI_Unizar/1374046234
+http://www.unizar.es/
+Results shown
 ```
-The system will also create a file with the 58 total matching documents
+
+Podemos espeficiar incluso el máximo de resultados que queremos ver
+Además el sistema creará un documento con todos los resultados.
+
 Comandos útiles pero prescindibles:
 
 * Si en algún momento quiero parar la ejecución del crawler tan solo tengo que ejecutar:
