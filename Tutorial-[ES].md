@@ -121,7 +121,7 @@ Indexed correctly
 
 Y ahora para realizar una búsqueda tan solo tenemos que hacer esto:
 ```
-search --query 'unizar universidad'  --idCrawl 1 --idUser 1
+search --query 'unizar universidad'  --idCrawl 1 --idUser 1 --top 5
 ```
 
 Expected output:
