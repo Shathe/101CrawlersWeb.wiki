@@ -129,7 +129,7 @@ Indexed correctly
 
 And know we can search the information we want just like this:
 ```
-search --query 'unizar universidad'  --idCrawl 1 --idUser 1 --max 5
+search --query 'unizar universidad'  --idCrawl 1 --idUser 1 --top 5
 ```
 
 Expected output:
@@ -142,6 +142,8 @@ http://paper.li/OTRI_Unizar/1374046234
 http://www.unizar.es/
 Results shown
 ```
+
+Results are order from high to low importance.
 
 We can even specify the number of results we want to see in the console.
 If we don't specify a maximun number of results, the system will return us all the results
