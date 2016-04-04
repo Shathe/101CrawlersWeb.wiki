@@ -135,7 +135,9 @@ http://www.unizar.es/
 Results shown
 ```
 
-Podemos espeficiar incluso el máximo de resultados que queremos ver
+Los resultados están ordenados de mayor a menos importancia respecto a nuestra búsqueda.
+Podemos especificar incluso el máximo de resultados que queremos ver en la consola.
+Si no lo hacemos, nos devolverá todos los resultados.
 Además el sistema creará un documento con todos los resultados.
 
 Comandos útiles pero prescindibles:
