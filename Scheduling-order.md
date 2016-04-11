@@ -1,7 +1,4 @@
-
-Crear Diagramas para los distintos proyectos  con UMLET.
-
-Crear esquemas sobre los datos de esta primera versión distribuida 1 proyecto N imagenes, 1 Imagen 1 Contenedor..etc
+Recordar: 1 proyecto N imagenes, 1 Imagen N Contenedor
 Desarrollo web:
 
 -Comprobar si ya actualiza el ng-repeat
