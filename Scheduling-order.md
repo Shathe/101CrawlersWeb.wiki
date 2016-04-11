@@ -1,9 +1,3 @@
-Mirar si spring shell se puede hacer en modo detach
-Ahora butler hay que ponerlo para que los comandos puedan ejecutarse desde línea de comandos desde el servidor para crear y monitorizacion, cambiar el id de las imágenes y los contenedores. Como ahora los proyectos tendrán un identificador único, quitar en los comandos lo de idusuario y cambiar id crawl por id proyecto 
-
-Documentarlo en un issue.
-
-Ahora cada wiki irá sobre un proyecto,  dejarlo claro en las wikis.
 
 Crear Diagramas para los distintos proyectos  con UMLET.
 
