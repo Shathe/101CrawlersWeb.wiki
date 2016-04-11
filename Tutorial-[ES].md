@@ -187,7 +187,7 @@ Container deleted correctly
 
 * Y si en cambio lo que quiero borrar es la imagen tan solo tengo que ejecutar:
 ```
-deleteImage --containerName container --idProject 5 --imageName nueva
+deleteImage --idProject 5 --imageName nueva
 ```
 
 Salida esperada:
