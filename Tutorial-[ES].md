@@ -30,7 +30,7 @@ Supongamos que somos el usuario con identificador 1 y que es nuestro primer craw
 
 -1. Ejecutar la configuración: 
 ```
-config --file conf_tutorial.yml --idUser 1 --idCrawl 1
+config --file conf_tutorial.yml --idProject 1 
 ```
 
 Salida esperada:
@@ -42,7 +42,7 @@ En este paso el sistema validará el fichero de configuración. En el caso de qu
 
 -2. Ejecutar su construcción:
 ```
-build --idUser 1 --idCrawl 1
+build --idProject 5 --imageName nueva
 ```
 
 Salida esperada:
@@ -54,7 +54,7 @@ En este paso, el sistema creará la imagen de docker especificada por el usuario
 
 -3. Ejecutar el arranque de docker:
 ```
-start --idUser 1 --idCrawl 1
+start --containerName container --idProject 5 --imageName nueva
 ```
 
 Salida esperada:
@@ -67,7 +67,7 @@ En caso de que el contenedor haya sido pausado o parado, este comando servirá t
 
 -4. Ejecutar el arranque del crawler:
 ```
-run --idUser 1 --idCrawl 1
+run --containerName container --idProject 5 --imageName nueva
 ```
 
 Salida esperada:
@@ -83,7 +83,7 @@ Ahora ya solo hay que esperar a recopilar la información.
 
 Vamos a ejecutar un comando para saber información sobre el crawler
 ```
-info --idUser 1 --idCrawl 1 
+info --containerName container --idProject 5 --imageName nueva
 ```
 Salida esperada:
 ```
@@ -93,7 +93,7 @@ The crawler is running
 Ahora vamos a esperar unos minutos a que termine
 [.. 10 minutes después..]
 ```
-finished --idUser 1 --idCrawl 1 
+finished --containerName container --idProject 5 --imageName nueva
 ```
 Las dos posibles salidas son:
 ```
@@ -111,7 +111,7 @@ Yes, the crawler has finished
 Lo primero de todo, hay que tener en cuenta que antes de poder buscar, hay que indexar la información. Como hemos elegido "extraction: round" se irá actualizando el índice solo, pero de todas formas, podemos hacerlo manualmente.
 
 ```
-index --idUser 1 --idCrawl 1 
+index --containerName container --idProject 5 --imageName nueva
 ```
 
 Expected output:
@@ -121,7 +121,7 @@ Indexed correctly
 
 Y ahora para realizar una búsqueda tan solo tenemos que hacer esto:
 ```
-search --query 'unizar universidad'  --idCrawl 1 --idUser 1 --top 5
+search --query 'unizar universidad'  --containerName container --idProject 5 --imageName nueva --top 5
 ```
 
 Expected output:
@@ -144,7 +144,7 @@ Comandos útiles pero prescindibles:
 
 * Si en algún momento quiero parar la ejecución del crawler tan solo tengo que ejecutar:
 ```
-stopCrawl --idUser 1 --idCrawl 1
+stopCrawl --containerName container --idProject 5 --imageName nueva
 ```
 
 Salida esperada:
@@ -155,7 +155,7 @@ Crawl stopped correctly
 
 * Si quiero parar el contenedor porque por ejemplo, quiero pararlo para eliminarlo, tan solo tengo que ejecutar:
 ```
-stopContainer --idUser 1 --idCrawl 1
+stopContainer --containerName container --idProject 5 --imageName nueva
 ```
 
 Salida esperada:
@@ -167,7 +167,7 @@ Esto sirve para poder eliminarlo, cuando el crawler haya terminado y ya no se ne
 
 * Si quiero pausar el contenedor porque por ejemplo, no quiero que avance de momento o no quiero gastar recursos, ejecuto:
 ```
-pauseContainer --idUser 1 --idCrawl 1
+pauseContainer --containerName container --idProject 5 --imageName nueva
 ```
 
 Salida esperada:
@@ -177,7 +177,7 @@ Container paused correctly
 
 * Si quiero borrar el contenedor tan solo tengo que ejecutar:
 ```
-deleteContainer --idUser 1 --idCrawl 1
+deleteContainer --containerName container --idProject 5 --imageName nueva
 ```
 
 Salida esperada:
@@ -187,7 +187,7 @@ Container deleted correctly
 
 * Y si en cambio lo que quiero borrar es la imagen tan solo tengo que ejecutar:
 ```
-deleteImage --idUser 1 --idCrawl 1
+deleteImage --containerName container --idProject 5 --imageName nueva
 ```
 
 Salida esperada:
