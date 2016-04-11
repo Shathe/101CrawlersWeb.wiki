@@ -199,7 +199,7 @@ Container deleted correctly
 
 * If we want to delete the docker image:
 ```
-deleteImage --containerName container --idProject 5 --imageName nueva
+deleteImage --idProject 5 --imageName nueva
 ```
 
 Expected output:
