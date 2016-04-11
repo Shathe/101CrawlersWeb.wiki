@@ -31,7 +31,7 @@ For this tutorial We are going to play the role of the User 1 and we are going t
 
 -1. Execute the configuration: 
 ```
-config --file conf_tutorial.yml --idUser 1 --idCrawl 1
+config --file conf_tutorial.yml --idProject 1 
 ```
 
 Expected output:
@@ -44,7 +44,7 @@ In this step, the system will validate our file. If there is any error on the fi
 
 -2. Execute its building:
 ```
-build --idUser 1 --idCrawl 1
+build --idProject 5 --imageName nueva
 ```
 
 Expected output:
@@ -57,7 +57,8 @@ In this step, the system will create the docker image (specified by the user in 
 
 -3. Start docker:
 ```
-start --idUser 1 --idCrawl 1
+start --containerName container --idProject 5 --imageName nueva
+
 ```
 
 Expected output:
@@ -72,7 +73,7 @@ This command works for restarting the container when it has been whether paused 
 
 -4. Run the crawl:
 ```
-run --idUser 1 --idCrawl 1
+run --containerName container --idProject 5 --imageName nueva
 ```
 
 Expected output:
@@ -89,7 +90,7 @@ We can extract this information whether the crawl has finished or not, Knowing t
 
 We can execute the info command, let's see:
 ```
-info --idUser 1 --idCrawl 1 
+info --containerName container --idProject 5 --imageName nueva 
 ```
 Expected output:
 ```
@@ -102,7 +103,7 @@ We see the crawler in now running, let's wait some minutes
 Now we are going to execute another command to see if it has finished:
 
 ```
-finished --idUser 1 --idCrawl 1 
+finished --containerName container --idProject 5 --imageName nueva
 ```
 Possible outputs:
 ```
@@ -119,7 +120,7 @@ Yes, the crawler has finished
 First of all we have to know, before searching, we have to index the information. As we have set "extraction: round" it will be indexed in each round so the index will be updated. Nevertheless we can do it ourselves
 
 ```
-index --idUser 1 --idCrawl 1 
+index --containerName container --idProject 5 --imageName nueva
 ```
 
 Expected output:
@@ -129,7 +130,7 @@ Indexed correctly
 
 And know we can search the information we want just like this:
 ```
-search --query 'unizar universidad'  --idCrawl 1 --idUser 1 --top 5
+search --query 'unizar universidad'  --containerName container --idProject 5 --imageName nueva --top 5
 ```
 
 Expected output:
@@ -155,7 +156,7 @@ Useful commands:
 
 * If we ever need to stop the crawl:
 ```
-stopCrawl --idUser 1 --idCrawl 1
+stopCrawl --containerName container --idProject 5 --imageName nueva
 ```
 
 Expected output:
@@ -168,7 +169,7 @@ This is useful if we want to stop consuming resources when we have extracted som
 
 * If we ever need to stop the container:
 ```
-stopContainer --idUser 1 --idCrawl 1
+stopContainer --containerName container --idProject 5 --imageName nueva1
 ```
 
 Expected output:
@@ -179,7 +180,7 @@ Useful for not cosuming resources anymore.
 
 * If we want to pause the container because I dont want the crawl to keep going:
 ```
-pauseContainer --idUser 1 --idCrawl 1
+pauseContainer --containerName container --idProject 5 --imageName nueva
 ```
 
 Expected output:
@@ -189,7 +190,7 @@ Container paused correctly
 
 * If we want to delete the container:
 ```
-deleteContainer --idUser 1 --idCrawl 1
+deleteContainer --containerName container --idProject 5 --imageName nueva
 ```
 Expected output:
 ```
@@ -198,7 +199,7 @@ Container deleted correctly
 
 * If we want to delete the docker image:
 ```
-deleteImage --idUser 1 --idCrawl 1
+deleteImage --containerName container --idProject 5 --imageName nueva
 ```
 
 Expected output:
