@@ -1,10 +1,6 @@
 Recordar: 1 proyecto N imagenes, 1 Imagen N Contenedor
 Desarrollo web:
 
--Comprobar si ya actualiza el ng-repeat
-
--Realizar un diseño en html primero de los proyectos para listar, crear, editar y borrar (mirar bootsnip)
-
 -Implementarlo en el servidor y realizar comprobaciones de funcionamiento con esas 4 operaciones.
 
 -Realizar lo mismo con las imágenes y los contenedores.
