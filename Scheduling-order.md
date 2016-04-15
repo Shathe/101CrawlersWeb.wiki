@@ -1,9 +1,6 @@
-Recordar: 1 proyecto N imagenes, 1 Imagen N Contenedor
 Desarrollo web:
 
--Implementarlo en el servidor y realizar comprobaciones de funcionamiento con esas 4 operaciones.
-
--Realizar lo mismo con las imágenes y los contenedores.
+-Cambiar funcionamiento de butler referente a los plugins según lo hablado con Javier 
 
 -Traspasar el código de _butler_ al servidor y transformar _butler_ en peticiones a este.
 (Recordar que hasta ahora los Dockers descargaban _butler_ desde Shathe/101CrawlersWeb y cogían el jar para indexar desde dentro, comprobar que funciona ahora con el nuevo sistema, el _butler_ local puede funcionar así pero el distribuido habrá que pensar alguna otra forma)
