@@ -5,7 +5,10 @@ Desarrollo web:
 -Traspasar el código de _butler_ al servidor y transformar _butler_ en peticiones a este. Paso a paso, ir realizando cadaopearacion que se realiza en el tutorial
 -Comprobar que cada vez que se crea o borra una imagen o conteneodr se realizan las operaciones con butler consecuetnes (los nombres ahora seran los ids)
 
-Realizar otra vez los diagramas
+Realizar otra vez los diagramas.
+
+Crear nuevo diagrama sobre DATABASES, HDFS y JDBC y sus modelso de datos
+
 Se aplicará al sistema web el funcionamiento del sistema.
 Implementar el HDFS
 ¿Pensar sobre si en posteriores iteraciones se intentará al final algo de machine learning o intentar que los dockers puedan ser ejecutados en diferentes máquinas?
