@@ -75,11 +75,3 @@ crawlSystem:
 
 
 En el caso de que haya algún problema, se indicará el primer error encontrado.
-
-Si se quiere añadir un plugin, se debe tener en el mismo directorio el fichero .xml y el .jar, siendo el fichero .xml llamado de la misma forma que el nombre del plugin, se puede añadir varios jars para un mismo plugin.
-
-Ejemplo:
-plugin: nuevo
-nuevo.xml
-exec.jar
-exec2.jar
