@@ -50,7 +50,7 @@ crawlSystem:
     queueMode: byHost # fetcher.queue.mode
 
 #OPTIONAL CONFIGURATIONS (CAN BE OMITTED)
-    #Plugins are not specified in the DSL, they have to be in a folder named 'Plugins' in the same level of the
+    #Plugins are not specified in the DSL, they have to be in a folder named 'plugins' in the same level of the
     #DSL file. This folder must have one folder for every plugin you want to add and that folder must have the
     #compiled plugin ( plugin.xml and its jar files)
 
