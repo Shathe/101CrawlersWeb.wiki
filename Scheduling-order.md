@@ -3,7 +3,7 @@ Desarrollo web:
 -Cambiar funcionamiento de butler referente a los plugins según lo hablado con Javier 
 
 -Traspasar el código de _butler_ al servidor y transformar _butler_ en peticiones a este. Paso a paso, ir realizando cadaopearacion que se realiza en el tutorial
--Comprobar que cada vez que se crea o borra una imagen o conteneodr se realizan las operaciones con butler consecuetnes (los nombres ahora seran los ids)
+-Comprobar que cada vez que se crea o borra una imagen o conteneodr se realizan las operaciones con butler consecuetnes (los nombres ahora seran los ids) Y QUE EL NOMBRE DEL PROYECTO AHORA SERA IDPROYECTO_IDCONFIGURACION
 
 Realizar otra vez los diagramas.
 
