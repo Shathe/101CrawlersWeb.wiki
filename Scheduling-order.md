@@ -9,6 +9,8 @@ Realizar otra vez los diagramas.
 
 Crear nuevo diagrama sobre DATABASES, HDFS y JDBC y sus modelso de datos
 
+Algo mas en el contendor como indexar resutlados de busquedas, como en tiempo real mirar cuantos links se han recorrido o cuantas rondas se han recorrido de las que tiene..
+
 Se aplicará al sistema web el funcionamiento del sistema.
 Implementar el HDFS
 ¿Pensar sobre si en posteriores iteraciones se intentará al final algo de machine learning o intentar que los dockers puedan ser ejecutados en diferentes máquinas?
