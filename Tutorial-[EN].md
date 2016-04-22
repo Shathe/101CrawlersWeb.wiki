@@ -96,6 +96,14 @@ Expected output:
 ```
 The crawler is running
 ```
+or the status of the container 
+```
+status --containerName container --idProject 5 --imageName nueva 
+```
+Expected output:
+```
+Running
+```
 
 We see the crawler in now running, let's wait some minutes
 [.. 10 minutes later..]
