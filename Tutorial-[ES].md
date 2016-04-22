@@ -89,6 +89,14 @@ Salida esperada:
 ```
 The crawler is running
 ```
+o el estado del contenedor
+```
+status --containerName container --idProject 5 --imageName nueva 
+```
+Salida esperada:
+```
+Running
+```
 
 Ahora vamos a esperar unos minutos a que termine
 [.. 10 minutes después..]
