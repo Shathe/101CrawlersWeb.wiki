@@ -114,6 +114,18 @@ Yes, the crawler has finished
 ```
 
 
+
+Si quieres saber algo más sobre la información del crawler, también puedes probar con esto:
+```
+runningStatus --containerName container --idProject 5 --imageName nueva 
+```
+Salida esperada:
+```
+Fetched links: 2, unfetched links: 170, rounds: 1/2
+```
+Esto significa que el crawler lleva 1 de 2 rondas realizadas, que ha recopilado información de 2 links y que en la siguiente ronda, valorará extraer información de 170 links.
+
+
 -6.Extraer la información:
 
 Lo primero de todo, hay que tener en cuenta que antes de poder buscar, hay que indexar la información. Como hemos elegido "extraction: round" se irá actualizando el índice solo, pero de todas formas, podemos hacerlo manualmente.
