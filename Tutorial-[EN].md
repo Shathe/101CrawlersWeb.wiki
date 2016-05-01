@@ -123,6 +123,18 @@ Yes, the crawler has finished
 ```
 
 
+
+If you want to some info about the running crawler, you can see the most important information just like this:
+```
+runningStatus --containerName container --idProject 5 --imageName nueva 
+```
+Expected output:
+```
+Fetched links: 2, unfetched links: 170, rounds: 1/2
+```
+
+This means that your crawler has done 1 out of 2 rounds, that has got the info of 2 links, the next round is gonna see if some of the 170 unfetched links have valuable information.
+
 -6. Extracting the information:
 
 First of all we have to know, before searching, we have to index the information. As we have set "extraction: round" it will be indexed in each round so the index will be updated. Nevertheless we can do it ourselves
