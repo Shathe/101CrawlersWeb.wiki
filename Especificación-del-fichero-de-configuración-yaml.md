@@ -1,5 +1,5 @@
 Para crear el sistema de crawling se ha de especificar ciertos aspectos del sistema.
-[Ejemplo] (https://github.com/Shathe/101CrawlersWeb/blob/master/source-java/Crawler/conf.yml)
+[Ejemplo] (https://github.com/Shathe/101CrawlersWeb/blob/master/source-java/Crawler/conf_tutorial.yml)
 
 En lo que se refiere al contenedor docker, se ha de especificar el sistema operativo sobre el que va a correr el sistema de crawling.
 Del OS se debe especificar el nombre y la versión de esta forma:
