@@ -87,7 +87,7 @@ info --containerName container --idProject 5 --imageName nueva
 ```
 Salida esperada:
 ```
-The crawler is running
+Running
 ```
 o el estado del contenedor
 ```
